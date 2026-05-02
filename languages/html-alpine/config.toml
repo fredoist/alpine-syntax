@@ -1,0 +1,8 @@
+name = "HTML (Alpine)"
+grammar = "html"
+path_suffixes = ["html"]
+line_comments = []
+completion_query_characters = ["-", ":", "@", "$"]
+
+[language_servers]
+"alpine-ls" = { name = "Alpine.js Language Server" }
